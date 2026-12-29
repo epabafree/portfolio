@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanya Khisty portfolio</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Social media, creative direction, branding, freelance and menu writing by Sanya Khisty.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0b0a;--s1:#1d1b18;--s2:#2d2a26;--fg:#e9e3d8;--body:#bdb6aa;--muted:#968f84;--line:#2c2a26;--lime:#dff454;--hi:#dff454;--ink:#14130f;--serif:"Instrument Serif",Georgia,serif;--ease:cubic-bezier(.22,.8,.2,1)}
+:root.lite{color-scheme:light;--bg:#e9e4da;--s1:#f7f4ed;--s2:#e3ddd0;--fg:#1d1b17;--body:#4b473f;--muted:#6b665b;--line:#d8d1c3;--hi:#5b6b00}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:104px;overflow-x:clip;background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;transition:background .5s,color .5s}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(42px,6vw,76px)}
+em{color:var(--hi)}
+a{color:inherit}
+img{display:block;max-width:100%}
+.w{max-width:1320px;margin:0 auto;padding-inline:clamp(16px,4vw,48px)}
+.sec{padding-top:clamp(84px,11vw,160px)}
+.sub{color:var(--muted);max-width:46ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:11px 22px;border:0;border-radius:99px;background:var(--s2);color:var(--fg);font:500 16px/1.2 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .45s var(--ease),background .3s,color .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.97)}
+.btn.full{background:var(--lime);color:var(--ink)}
+.btn svg,.go svg{width:18px;height:18px}
+.glow{position:relative}
+.glow::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .5s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),#dff45418,transparent 70%)}
+.glow:hover::before{opacity:1}
+:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+[hidden]{display:none!important}
+@keyframes rise{from{opacity:0;translate:0 64px;scale:.97}}
+@keyframes in{from{opacity:0;translate:0 .35em}}
+@supports(animation-timeline:view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}
+::view-transition-group(*){animation-duration:.65s;animation-timing-function:cubic-bezier(.22,.8,.2,1)}
+::view-transition-group(cover){border-radius:36px;overflow:clip}
+::view-transition-old(root){animation:.25s ease both vo}
+::view-transition-new(root){animation:.55s .1s cubic-bezier(.22,.8,.2,1) both vi}
+@keyframes vo{to{opacity:0}}
+@keyframes vi{from{opacity:0;translate:0 28px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
+</style></head>
+<body>
+
+<style>
+.bar{position:sticky;top:12px;z-index:20;margin:12px auto 0;width:min(1240px,100% - 24px);display:flex;align-items:center;gap:8px;padding:6px 6px 6px 22px;border-radius:99px;background:color-mix(in srgb,var(--s1) 82%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 10px 40px #0004,inset 0 0 0 1px var(--line);view-transition-name:bar}
+.brand{flex:none;font:400 25px/1 var(--serif);text-decoration:none;padding:8px 0}
+.tabs{position:relative;display:flex;margin-left:auto;overflow-x:auto;scrollbar-width:none;border-radius:99px}
+.tabs a{position:relative;z-index:1;flex:none;display:flex;align-items:center;min-height:44px;padding:0 15px;color:var(--muted);font-size:15px;font-weight:500;text-decoration:none;transition:color .35s}
+.tabs a:hover{color:var(--fg)}
+.tabs a[aria-current]{color:var(--bg)}
+.tabs i{position:absolute;inset-block:0;left:0;width:0;border-radius:99px;background:var(--fg);transition:transform .6s var(--ease),width .6s var(--ease)}
+.tabs :focus-visible{outline-offset:-4px;border-radius:99px}
+.mode{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--s2);color:var(--fg);cursor:pointer;display:grid;place-items:center}
+.mode svg{width:20px;transition:transform .7s var(--ease)}
+.lite .mode svg{transform:rotate(180deg)}
+@media(max-width:640px){.bar{padding-left:16px}.brand em{display:none}.tabs{mask-image:linear-gradient(90deg,#000 82%,#0004)}}
+</style>
+<div class="bar"><a class="brand" href="#home" aria-label="Sanya Khisty, home">Sanya <em>Khisty</em></a><nav class="tabs" id="tabs" aria-label="Sections"></nav><button class="mode" id="mode" aria-label="Switch between dark and light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></div>
+
+<main>
+<div id="v-home">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;padding-top:clamp(40px,5vw,72px)}
+.open{display:inline-flex;align-items:center;gap:10px;color:var(--body);font-size:15px}
+.open i{width:9px;height:9px;border-radius:50%;background:var(--hi);animation:ping 2.4s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--hi) 60%,transparent)}70%,100%{box-shadow:0 0 0 13px transparent}}
+.hero h1{font-size:clamp(66px,10.4vw,152px);line-height:.88;letter-spacing:-.03em;margin:20px 0 28px -.03em}
+.hero h1 span{display:inline-block;animation:in 1.1s var(--ease) both;animation-delay:calc(var(--i)*45ms)}
+.lead{font:400 clamp(25px,2.7vw,36px)/1.18 var(--serif);max-width:25ch;text-wrap:balance}
+.hero .txt{color:var(--body);max-width:47ch;margin:16px 0 28px}
+.act{display:flex;flex-wrap:wrap;gap:10px}
+.pic{position:relative;justify-self:center;width:min(100%,430px);aspect-ratio:4/5}
+.aura{position:absolute;inset:-34%;background:radial-gradient(closest-side,#dff45440,#dff45412 55%,transparent);transform:translate(var(--ax,0),var(--ay,0));transition:transform 1.4s var(--ease);pointer-events:none}
+.lite .aura{background:radial-gradient(closest-side,#dff454b0,#dff45440 55%,transparent)}
+.pic .im{position:absolute;inset:0;overflow:hidden;border-radius:50% 50% 44% 56%/42% 46% 54% 58%;animation:morph 14s ease-in-out infinite alternate}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+@keyframes morph{33%{border-radius:42% 58% 55% 45%/50% 40% 60% 50%}66%{border-radius:56% 44% 48% 52%/44% 54% 46% 56%}to{border-radius:46% 54% 60% 40%/54% 48% 52% 46%}}
+.chip{position:absolute;padding:12px 19px 13px;border-radius:26px;background:var(--s2);color:var(--body);font-size:14px;line-height:1.3;box-shadow:0 14px 40px #0006;animation:bob 6s ease-in-out infinite alternate}
+.chip b{display:block;font:400 32px/1 var(--serif);color:var(--fg)}
+.chip.a{left:-7%;bottom:15%}.chip.b{right:-3%;top:11%;animation-delay:-3s;background:var(--lime);color:var(--ink)}.chip.b b{color:var(--ink)}
+@keyframes bob{from{transform:translateY(-7px)}to{transform:translateY(9px)}}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.pic{width:min(78%,340px)}.chip.a{left:-12%}.chip.b{right:-12%}}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,7vw,96px)}
+.nums div{padding:4px clamp(10px,2vw,30px)}
+.nums div:first-child{padding-left:0}
+.nums b{display:block;font:400 clamp(50px,7.2vw,100px)/1 var(--serif);letter-spacing:-.03em}
+.nums span{color:var(--muted);font-size:15px;line-height:1.35;display:block}
+@media(max-width:560px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 0}.nums div{padding:0 10px 0 0}}
+</style>
+<section class="w"><div class="hero" id="hero">
+  <div>
+    <p class="open"><i></i>Open to new work. Based in Pune, India</p>
+    <h1 aria-label="Sanya Khisty"><span style="--i:0">S</span><span style="--i:1">a</span><span style="--i:2">n</span><span style="--i:3">y</span><span style="--i:4">a</span><br><em><span style="--i:5">K</span><span style="--i:6">h</span><span style="--i:7">i</span><span style="--i:8">s</span><span style="--i:9">t</span><span style="--i:10">y</span></em></h1>
+    <p class="lead">I went from intern to leading social and content for 10+ brands in about two years.</p>
+    <p class="txt">Now I work directly with founders on content, copy and how their brand comes across. I’m also an avid Instagram connoisseur (doomscroller who?), so the feed is second nature.</p>
+    <div class="act"><a class="btn full" href="#work">See my work</a><button class="btn" data-copy id="copy1">Copy my email</button><a class="btn" href="#cv">CV</a></div>
+  </div>
+  <div class="pic"><div class="aura"></div><div class="im"><img src="sanya.jpg" alt="Sanya smiling in a yellow embroidered kurta and pink dupatta, under a tree hung with lights"></div><p class="chip a"><b>2 → 7</b>people, the team I grew</p><p class="chip b"><b>12</b>accounts at once</p></div>
+</div>
+<div class="nums"><div><b data-n>10+</b><span>brands led at an agency</span></div><div><b data-n>7</b><span>new clients onboarded</span></div><div><b data-n>20+</b><span>projects completed</span></div><div><b data-n>98.9%</b><span>satisfied clients</span></div></div>
+</section>
+
+<style>
+.panels{display:flex;gap:10px;height:clamp(440px,50vw,600px);margin-top:clamp(28px,4vw,48px)}
+.panels a{position:relative;flex:1 1 0;overflow:hidden;border-radius:38px;background:#1a1917;color:#e9e3d8;text-decoration:none;transition:flex-grow .85s var(--ease)}
+.panels a.on{flex-grow:6.2}
+.panels img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),opacity .6s;opacity:.62}
+.panels a.on img{opacity:1;transform:scale(1.03) translateY(-6%)}
+.panels a::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0e0d0ce8,#0e0d0c00 58%)}
+.panels .v,.panels .h{position:absolute;z-index:1;transition:opacity .4s}
+.panels .v{left:50%;bottom:28px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font:400 clamp(23px,2.3vw,31px)/1 var(--serif);white-space:nowrap}
+.panels .on .v{opacity:0}
+.panels .h{left:clamp(20px,2.6vw,36px);right:clamp(20px,2.6vw,36px);bottom:clamp(20px,2.6vw,34px);display:flex;justify-content:space-between;align-items:end;gap:18px;opacity:0;width:max-content;max-width:calc(100% - 40px)}
+.panels .on .h{opacity:1;transition:opacity .5s .3s;width:auto;max-width:none}
+.panels .h b{display:block;font:400 clamp(32px,4.2vw,58px)/1 var(--serif);letter-spacing:-.015em}
+.panels .h span span{display:block;color:#bdb6aa;margin-top:9px;max-width:40ch;line-height:1.4}
+.go{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--lime);color:var(--ink);transition:transform .5s var(--ease)}
+a:hover>.h>.go,a:hover>.go{transform:rotate(-45deg)}
+@media(max-width:620px){.panels{flex-direction:column;height:auto}.panels a,.panels a.on{flex:none;height:300px;border-radius:32px}.panels img,.panels a.on img{opacity:1;height:78%;transform:none}.panels a::after{background:linear-gradient(to top,#141311 24%,#14131100 62%)}.panels .h span span{display:none}.panels .v{display:none}.panels .h{opacity:1;width:auto;max-width:none}.panels .h b{font-size:32px}.go{width:48px;height:48px}}
+</style>
+<section class="w sec" id="work"><h2 class="rv">Pick what you <em>need</em></h2><p class="sub rv">Five kinds of work. Open any one to see the projects, my part in them and the results.</p><div class="panels rv" id="panels"></div></section>
+
+<style>
+.path{margin-top:clamp(28px,4vw,52px)}
+.role{display:grid;grid-template-columns:clamp(64px,13vw,170px) minmax(0,1fr) minmax(0,1.15fr);gap:0 clamp(14px,3vw,44px);text-decoration:none}
+.role>*{padding-block:clamp(26px,3.6vw,46px)}
+.role .wv{position:relative;padding:0}
+.wv svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.wv path{fill:none;stroke:var(--s2);stroke-width:3;vector-effect:non-scaling-stroke}
+.wv .lit{stroke:var(--hi)}
+@supports(animation-timeline:view()){.wv .lit{clip-path:inset(0 -10px);animation:draw linear both;animation-timeline:view();animation-range:cover 12% cover 48%}}
+@keyframes draw{from{clip-path:inset(0 -10px 100%)}to{clip-path:inset(0 -10px)}}
+.wv i{position:absolute;top:50%;left:var(--x);width:22px;height:22px;margin:-11px;border-radius:50%;background:var(--bg);border:3px solid var(--hi);transition:transform .5s var(--ease),background .4s}
+.role:hover .wv i{transform:scale(1.5);background:var(--hi)}
+.role h3{font-size:clamp(28px,3.3vw,44px);transition:color .4s}
+.role:hover h3{color:var(--hi)}
+.role small{display:block;color:var(--muted);font-size:15px;margin-top:8px;line-height:1.4}
+.role p{color:var(--body);max-width:52ch}
+.steps{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;font-size:14px;color:var(--body)}
+.steps span{padding:5px 13px;border-radius:99px;background:var(--s2)}
+.steps span:last-child{background:var(--lime);color:var(--ink);font-weight:500}
+@media(max-width:700px){.role{grid-template-columns:52px minmax(0,1fr)}.role>div:last-child{grid-column:2;padding-top:0;margin-top:-14px}.role .wv{grid-row:1/3}.role>div:nth-child(2){padding-bottom:26px}}
+</style>
+<section class="w sec" id="experience"><h2 class="rv">How I got <em>here</em></h2><p class="sub rv">Newest first. Select a role to see the work from it.</p><div class="path" id="path"></div></section>
+
+<style>
+.into{padding-top:clamp(84px,11vw,160px);overflow:hidden}
+.mq{display:flex;width:max-content;margin-top:30px;animation:mq 38s linear infinite}
+.mq:hover{animation-play-state:paused}
+.mq ul{display:flex;list-style:none;flex:none}
+.mq li{display:flex;align-items:center;font:400 clamp(50px,8.4vw,120px)/1.15 var(--serif);letter-spacing:-.02em;white-space:nowrap;transition:color .4s}
+.mq li:hover{color:var(--hi)}
+.mq li::after{content:"";width:.28em;height:.28em;margin:.1em .38em 0;border-radius:50%;background:var(--hi)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq{width:auto}.mq ul{flex-wrap:wrap;flex:1}.mq ul+ul{display:none}}
+</style>
+<section class="into" id="interests"><div class="w"><h2 class="rv" style="font-size:clamp(28px,3vw,38px)">Off the clock, I’m into</h2></div><div class="mq"><ul><li>Consumer behaviour</li><li>Digital culture</li><li>Travel and exploring culture</li><li>Concerts</li></ul><ul aria-hidden="true"><li>Consumer behaviour</li><li>Digital culture</li><li>Travel and exploring culture</li><li>Concerts</li></ul></div></section>
+
+<style>
+.cv{background:var(--s1);border-radius:clamp(30px,4vw,52px);padding:clamp(24px,5vw,72px)}
+.cvh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:22px;margin-bottom:clamp(30px,4vw,56px)}
+.cvh p{color:var(--muted);margin-top:12px}
+.cvg{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px clamp(28px,5vw,80px)}
+.cvg article{margin-bottom:38px}
+.cvg article:last-child{margin:0}
+.cvg h3{font-size:27px;line-height:1.12}
+.cvg article h3+p{color:var(--muted);font-size:15px;margin-top:5px}
+.cvg ul:not(.tags){padding-left:18px;margin-top:12px;color:var(--body)}
+.cvg li{margin:6px 0}
+.cvg li::marker{color:var(--hi)}
+.cvg aside>div{margin-bottom:34px}
+.cvg aside p{color:var(--body);margin-top:10px;line-height:1.5}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tags li{margin:0;border-radius:99px;padding:6px 14px;font-size:14px;line-height:1.35;background:var(--s2);color:var(--body)}
+@media(max-width:680px){.cvg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="w sec"><div class="cv" id="cv">
+  <div class="cvh"><div><h2>Curriculum <em>vitae</em></h2><p>Sanya Khisty, Pune, India</p></div><div class="act"><button class="btn full" data-copy id="copy2">Copy my email</button><a class="btn" href="https://www.linkedin.com/in/sanya-khisty-969793187/">LinkedIn</a><a class="btn" href="https://sanyacv.notion.site/Work-Portfolio-03eb817a65ea420aadfcedb67edbace8">Notion archive</a></div></div>
+  <div class="cvg"><div><article><h3>Freelance consultant, content writing and brand growth</h3><p>Pune, remote. August 2023 to present</p><ul><li>End-to-end content strategy and execution for brands across industries.</li><li>Tailored content strategies and brand narratives for clients including Amit Kale Photography.</li><li>Copy for social media, websites and campaigns that improved audience engagement and brand recall.</li><li>Direct work with founders and teams to refine positioning and storytelling.</li></ul></article><article><h3>Social media and content lead, Mediachondria Digital</h3><p>Mumbai, remote. December 2020 to March 2023</p><ul><li>Early team member, promoted from intern (2020–21) to executive (2021–22) to lead within about two years.</li><li>Led social media strategy and content creation for 10+ brands across industries.</li><li>Managed the creative team as it grew from 2 to 7 people, improving output and turnaround time.</li><li>Onboarded 7 new clients and oversaw up to 12 accounts at once.</li><li>Produced blogs, ad campaigns, emailers, website copy and viral short-form videos, with measurable growth in reach and engagement.</li><li>Streamlined content planning and workflows, reducing delays.</li><li>Supervised content planning, execution and community engagement across platforms.</li></ul></article><article><h3>Dubbing coordinator and production management intern, Sippy Media, LLC</h3><p>Mumbai. July to December 2019</p><ul><li>Coordinated dubbing production for Japanese content, managing timelines and creative execution.</li><li>Wrote ad scripts and marketing content for promotional campaigns.</li></ul></article><article><h3>Business development and content writing intern, Lido Learning</h3><p>Mumbai. June to July 2019</p><ul><li>Drove customer engagement and sales through direct outreach and relationship building.</li><li>Wrote scripts for educational videos aligned with the brand’s learning objectives.</li></ul></article></div><aside>
+    <div><h3>Skills</h3><ul class="tags"><li>Social media strategy</li><li>Content planning</li><li>Copywriting</li><li>Creative direction</li><li>Brand consulting</li><li>Campaign management</li><li>Storytelling</li><li>Team leadership</li><li>Cross-functional management</li><li>Client management</li><li>Research and analysis</li></ul></div>
+    <div><h3>Tools</h3><ul class="tags"><li>Canva</li><li>Instagram Edits</li><li>Mailchimp</li><li>Meta Business Suite</li><li>WordPress</li><li>Google Analytics (basic)</li><li>Google Docs and Sheets</li><li>Word</li><li>Excel</li><li>ChatGPT</li></ul></div>
+    <div><h3>Languages</h3><p>English, Hindi, Marathi</p></div>
+    <div><h3>Education</h3><p>Bachelor of Commerce (Business Management), 2021. R.A. Podar College of Commerce and Economics, Mumbai</p><p>Higher Secondary Certificate (Commerce), 2018. R.A. Podar College of Commerce and Economics, Mumbai</p><p>Secondary School Certificate (CBSE), 2016. Kendriya Vidyalaya R.D.S.O, Lucknow</p></div>
+    <div><h3>Certifications</h3><p>Performance marketing, Young Urban Project, November 2023</p><p>Stock trading, Trading Academy, November 2019</p></div>
+  </aside></div>
+</div></section>
+</div>
+
+<style>
+.head{padding-top:clamp(48px,7vw,104px);padding-bottom:clamp(30px,4vw,54px)}
+.head h1{font-size:clamp(52px,9.4vw,140px);line-height:.92;letter-spacing:-.025em;outline:0;margin-bottom:26px}
+.head>div{display:flex;flex-wrap:wrap;gap:22px 40px;justify-content:space-between;align-items:end}
+.head p{max-width:42ch;color:var(--body);font-size:19px}
+.subs{display:flex;flex-wrap:wrap;gap:8px}
+.subs .btn{min-height:44px;font-size:15px;padding:9px 18px}
+.works{display:grid;gap:clamp(14px,1.8vw,24px)}
+.work{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;background:var(--s1);border-radius:clamp(30px,3.6vw,48px);padding:clamp(10px,1.1vw,16px)}
+.work .im{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:clamp(22px,2.8vw,36px);background:#e9e3d8}
+.work .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
+.work .im img.logo{mix-blend-mode:multiply}
+.work:hover .im img{transform:scale(1.06)}
+.work .im span{position:absolute;left:14px;bottom:14px;padding:5px 13px;border-radius:99px;background:#0e0d0cc0;color:#bdb6aa;font-size:13px}
+.work .nt{padding:clamp(18px,3.4vw,56px)}
+.work h3{font-size:clamp(31px,3.7vw,52px)}
+.who{color:var(--muted);font-size:15px;margin:12px 0 18px}
+.work .t{color:var(--body);max-width:54ch}
+.work dl{display:flex;flex-wrap:wrap;gap:16px 40px;margin-top:24px}
+.work dl div{display:flex;flex-direction:column;max-width:170px}
+.work dd{order:-1;font:400 clamp(50px,5.4vw,78px)/1 var(--serif);letter-spacing:-.02em;white-space:nowrap;color:var(--hi)}
+.work dt{font-size:15px;color:var(--muted);line-height:1.35}
+.links{display:grid;justify-items:start;margin-top:18px}
+.links a{padding:8px 0;line-height:1.4;text-underline-offset:6px;text-decoration-thickness:1px;text-decoration-color:var(--muted);transition:color .3s,transform .5s var(--ease)}
+.links a:hover{color:var(--hi);transform:translateX(7px)}
+@media(max-width:600px){.work{grid-template-columns:minmax(0,1fr)}.work .nt{padding:24px 14px 20px}}
+.next{position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;overflow:hidden;margin-top:clamp(14px,1.8vw,24px);min-height:clamp(190px,24vw,320px);padding:clamp(24px,4.4vw,64px);border-radius:clamp(30px,3.6vw,48px);background:#1a1917;color:#e9e3d8;text-decoration:none}
+.next img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;opacity:.42;transition:transform 1.4s var(--ease),opacity .6s}
+.next:hover img{transform:scale(1.06);opacity:.65}
+.next>.go{position:relative}
+.next>span{position:relative;text-shadow:0 2px 24px #0e0d0c}
+.next b{display:block;font:400 clamp(38px,6.6vw,96px)/1 var(--serif);letter-spacing:-.02em}
+</style>
+<div id="v-section" hidden></div>
+</main>
+
+<style>
+.end{margin-top:clamp(84px,10vw,150px)}
+.lets{position:relative;overflow:hidden;background:var(--lime);color:var(--ink);border-radius:clamp(30px,4vw,52px);padding:clamp(32px,7vw,104px) clamp(22px,5vw,72px)}
+.lets::after{content:"";position:absolute;right:-12%;top:-60%;width:62%;aspect-ratio:1;border-radius:50% 50% 44% 56%/42% 46% 54% 58%;background:#ecfa86;animation:morph 14s ease-in-out infinite alternate,spin 60s linear infinite}
+@keyframes spin{to{rotate:1turn}}
+.lets>*{position:relative;z-index:1}
+.lets h2{font-size:clamp(50px,9.4vw,136px);line-height:.92;margin-bottom:28px}
+.lets .btn{background:var(--ink);color:#e9e3d8}
+.lets :focus-visible{outline-color:var(--ink)}
+.mail{display:inline-block;font-size:clamp(18px,2.2vw,25px);font-weight:500;margin-bottom:26px;overflow-wrap:anywhere;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.fin{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:26px 40px;color:var(--muted);font-size:15px}
+</style>
+<footer class="w end" id="contact"><div class="lets"><h2>Let’s work together</h2><a class="mail" href="mailto:sanya.khisty@gmail.com">sanya.khisty@gmail.com</a><div class="act"><button class="btn" data-copy id="copy3">Copy my email</button><a class="btn" href="https://www.linkedin.com/in/sanya-khisty-969793187/">LinkedIn</a><a class="btn" href="https://medium.com/@sanya.khisty">Medium</a></div></div><div class="fin"><span>© 2026 Sanya Khisty</span><span>Pune, India</span></div></footer>
+
+<script>
+{
+/* ---------- The work. Edit text, links and stats here.
+   To use a real picture, add it beside this page and give the project  img:"file.jpg" . ---------- */
+const MD='Mediachondria Digital, December 2020 to March 2023',MDL=['Visit Mediachondria Digital','https://mediachondria.com/'];
+const S=[
+{id:'social-media',tab:'Social',name:'Social media management',cov:'calendar',
+ intro:'Strategy, content and the team behind it, for more than ten brands at once.',
+ works:[
+ {sub:'Strategy',title:'Social strategy for 10+ brands',who:MD,art:'calendar',txt:'I joined as an intern and was leading social and content within about two years. I took charge of strategy and content creation for more than ten of the agency’s brands, across different industries, and kept their calendars delivering on time.',stats:[['10+','brands led'],['12','accounts at once, at the peak']],links:[MDL]},
+ {sub:'Content',title:'Blogs, ads, emailers and viral reels',who:MD,art:'formats',txt:'I wrote and produced across formats, so a brand sounded like itself wherever people met it. The work contributed to measurable growth in reach and engagement.',tags:['Social copy','Short-form video','Blogs','Ad campaigns','Emailers','Website copy']},
+ {sub:'Team and clients',title:'Growing the team from 2 to 7',who:MD,art:'team',txt:'I managed the creative team as it more than tripled, and tightened how we planned content, which cut delays and sped up turnaround. I also brought new clients on board and supervised community engagement across platforms.',stats:[['2 → 7','people on the team'],['7','new clients onboarded']]},
+ {sub:'Affiliate',title:'An affiliate campaign that lifted sales',who:'Viral Fission, content marketing intern',art:'affiliate',txt:'I spearheaded an affiliate marketing campaign that increased sales, and wrote the blog posts and captions that helped bring in new users.',tags:['Affiliate marketing','Blog posts','Captions'],links:[['Visit Viral Fission','https://www.viralfission.com/']]}]},
+{id:'creative-direction',tab:'Creative',name:'Creative direction',cov:'mood',
+ intro:'Setting the look and the idea, then getting a team to make it well and on time.',
+ works:[
+ {sub:'Social design',title:'Directing social design at an agency',who:MD,art:'mood',txt:'I directed social media strategy and design, heading a team of two designers, a junior and interns. I also came up with content ideas for the agency’s own outreach and saw them through, often on tight deadlines.',tags:['Design direction','Content ideas','Team lead'],links:[MDL]},
+ {sub:'Dubbing and production',title:'Dubbing Japanese content',who:'Sippy Media, LLC, July to December 2019',art:'dub',txt:'I coordinated dubbing production for Japanese content, looking after both the timelines and the creative execution. Alongside that I wrote ad scripts and marketing content for promotional campaigns.',tags:['Dubbing production','Ad scripts','Scheduling'],links:[['Visit Sippy Media','https://www.sippymedia.com/']]}]},
+{id:'branding',tab:'Branding',name:'Branding and packaging',cov:'pack',
+ intro:'Working out what a brand stands for, and how it looks and sounds when you pick it up.',
+ works:[
+ {sub:'PausePick',title:'PausePick',who:'April 2024 to present',img:'pausepick.jpg',alt:'PausePick logo: red lettering, thin for Pause and bold italic for Pick',txt:'A brand I’ve been working on since April 2024. The logo makes the name do the work: “Pause” is thin and open, “Pick” is bold and leaning forward.',tags:['Brand identity','Logo']},
+ {sub:'Brand image',title:'Brand image for a photography team',who:'Amit Kale Photography, Mumbai',art:'camera',txt:'I consult on brand image for Amit Kale Photography, a renowned photography team based in Mumbai. That means refining how they’re positioned and building the brand narrative the rest of their content draws on.',tags:['Positioning','Brand narrative'],links:[['See the content work for this client','#freelance']]},
+ {sub:'Packaging',title:'Packaging',who:'Case study coming soon',art:'pack',txt:'Packaging work will go here: the product, the brief, and the front and back of the pack.'}]},
+{id:'freelance',tab:'Freelance',name:'Freelance work',cov:'desk',
+ intro:'Content strategy, copy and storytelling, working directly with founders and their teams.',
+ works:[
+ {sub:'Consulting',title:'Content and brand growth for founders',who:'Independent, August 2023 to present',art:'desk',txt:'I take on content from strategy through to finished copy for brands across industries. Working directly with founders lets us sort out positioning first, so the copy has something to say. The result has been better audience engagement and brand recall.',tags:['Social media','Websites','Campaigns']},
+ {sub:'Amit Kale Photography',title:'Content for Amit Kale Photography',who:'Lead content writer and editor, ongoing',art:'camera',txt:'I lead content writing and editing for this Mumbai photography team, with a content strategy built around their work and their voice.',tags:['Content strategy','Writing','Editing'],links:[['See the branding side of this work','#branding']]},
+ {sub:'Essays',title:'Essays on Medium',who:'Personal writing',art:'essay',txt:'Where I write for myself: digital culture, television, identity, and how to write better.',links:[['The Bear Season 4 reminded me of why I liked Season 1','https://medium.com/@sanya.khisty/the-bear-season-4-reminded-me-of-why-i-liked-season-1-b7e1fc4198c3'],['The doing and undoing of your identity','https://medium.com/@sanya.khisty/the-doing-and-undoing-of-your-identity-2b03e87a9a8b'],['Someone needs to talk about how stupid the “It girl” syndrome is','https://medium.com/@sanya.khisty/someone-needs-to-talk-about-how-stupid-the-it-girl-syndrome-is-bff9c15949d9'],['Your guide to writing better in 3 steps','https://medium.com/@sanya.khisty/your-guide-to-writing-better-in-3-steps-%EF%B8%8F-911121f6b267']]}]},
+{id:'menus',tab:'Menus',name:'Menu and hospitality writing',cov:'menu',
+ intro:'Writing for places people eat, drink and stay.',
+ works:[
+ {sub:'Menus',title:'Menu writing',who:'Case study coming soon',art:'menu',txt:'A menu will go here: the venue, what the menu had to do, and a few of the finished dish descriptions.'},
+ {sub:'Hospitality copy',title:'Hospitality copy',who:'Case study coming soon',art:'table',txt:'Hospitality writing will go here: the place, where the words appeared, and how they were used.'}]}
+];
+
+const roles=[
+['PausePick','April 2024 to present','Brand identity and logo.','branding'],
+['Freelance consultant','August 2023 to present','Content strategy, copy and positioning, working directly with founders and their teams.','freelance'],
+['Mediachondria Digital','December 2020 to March 2023','Joined the early team, led social and content for 10+ brands and grew the creative team from 2 to 7.','social-media',['Intern','Executive','Lead']],
+['Sippy Media, LLC','July to December 2019','Coordinated dubbing production for Japanese content and wrote ad scripts.','creative-direction'],
+['Lido Learning','June to July 2019','Direct sales outreach, and scripts for educational videos.','cv']];
+
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const lime=t=>t.replace(/(\S+)$/,'<em>$1</em>');
+$('tabs').innerHTML='<i></i><a href="#home">Home</a>'+S.map(s=>`<a href="#${s.id}">${s.tab}</a>`).join('')+'<a href="#cv">CV</a>';
+$('panels').innerHTML=S.map((s,i)=>`<a href="#${s.id}" class="${i?'':'on'}"><img src="a_${s.cov}.jpg" alt=""><span class="v" aria-hidden="true">${s.tab}</span><span class="h"><span><b>${s.name}</b><span>${s.intro}</span></span><i class="go">${arrow}</i></span></a>`).join('');
+$('path').innerHTML=roles.map(([n,d,t,h,st],i)=>{const x=i%2?86:14,a=i?50:x,z=i==roles.length-1?x:50,D=`M${a} 0C${a} 25 ${x} 25 ${x} 50S${z} 75 ${z} 100`;return `<a class="role" href="#${h}"><div class="wv" style="--x:${x}%"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${D}"/><path class="lit" d="${D}"/></svg><i></i></div><div class="rv"><h3>${n}</h3><small>${d}</small></div><div class="rv"><p>${t}</p>${st?`<div class="steps">${st.map(q=>`<span>${q}</span>`).join('')}</div>`:''}</div></a>`}).join('');
+
+/* expanding work panels */
+const ps=[...$('panels').children],open=a=>ps.forEach(p=>p.classList.toggle('on',p===a));
+ps.forEach(p=>{p.addEventListener('pointerenter',()=>open(p));p.addEventListener('focus',()=>open(p))});
+
+const work=(w,i)=>`<article class="work glow rv" id="w${i}"><div class="im"><img${w.img?' class="logo"':''} src="${w.img||`a_${w.art}.jpg`}" alt="${w.alt||''}">${w.img?'':'<span>Placeholder image</span>'}</div>
+<div class="nt"><h3>${w.title}</h3><p class="who">${w.who}</p><p class="t">${w.txt}</p>
+${w.stats?`<dl>${w.stats.map(([v,l])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join('')}</dl>`:''}
+${w.tags?`<ul class="tags">${w.tags.map(t=>`<li>${t}</li>`).join('')}</ul>`:''}
+${w.links?`<div class="links">${w.links.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`:''}</div></article>`;
+
+const mark=h=>{const t=$('tabs'),g=t.firstElementChild;t.querySelectorAll('a').forEach(a=>{const on=a.hash==='#'+h;
+ on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ if(on){g.style.width=a.offsetWidth+'px';g.style.transform=`translateX(${a.offsetLeft}px)`;t.scrollTo({left:a.offsetLeft-40,behavior:calm?'instant':'smooth'})}})};
+const at=()=>location.hash.slice(1)||'home',sec=h=>S.find(s=>s.id===h);
+const draw=()=>{
+ const h=at(),s=sec(h),n=S[(S.indexOf(s)+1)%S.length];
+ $('v-home').hidden=!!s;$('v-section').hidden=!s;mark(s||h==='cv'?h:'home');
+ if(s){
+  $('v-section').innerHTML=`<section class="w head"><h1 tabindex="-1">${lime(s.name)}</h1><div><p>${s.intro}</p><div class="subs">${s.works.map((w,j)=>`<button class="btn" data-to="w${j}">${w.sub}</button>`).join('')}</div></div></section><section class="w works">${s.works.map(work).join('')}</section><div class="w"><a class="next rv" href="#${n.id}"><img src="a_${n.cov}.jpg" alt=""><span>Next<b>${n.name}</b></span><i class="go">${arrow}</i></a></div>`;
+  scrollTo({top:0,behavior:'instant'});$('v-section').querySelector('h1').focus({preventScroll:true});
+ }else{const e=h!=='home'&&$(h);e?e.scrollIntoView({behavior:'instant'}):scrollTo({top:0,behavior:'instant'})}
+};
+/* the picture you select glides into place on the next page */
+let was=null;
+const go=()=>{
+ const h=at(),s=sec(h);
+ if(was===null||calm||!document.startViewTransition||(!s&&!sec(was))){
+  if(was!==null&&!s){mark(h==='cv'?h:'home');const e=h!=='home'&&$(h);e?e.scrollIntoView():scrollTo({top:0})}else draw();
+  was=h;return}
+ const pic=(r,id)=>{const src=`a_${sec(id)?.cov}.jpg`;return [...document.querySelectorAll(r+' img')].find(m=>m.getAttribute('src')===src&&m.checkVisibility()&&m.getBoundingClientRect().bottom>0&&m.getBoundingClientRect().top<innerHeight)};
+ const a=s&&(pic('.next',h)||pic('#panels',h));if(a)a.style.viewTransitionName='cover';was=h;
+ const v=document.startViewTransition(()=>{if(a)a.style.viewTransitionName='';draw();const b=a&&$('v-section').querySelector('.work img');if(b&&b.getAttribute('src')===a.getAttribute('src'))b.style.viewTransitionName='cover'});
+ v.ready.catch(()=>{});v.finished.finally(()=>document.querySelectorAll('img').forEach(m=>m.style.viewTransitionName=''));
+};
+addEventListener('hashchange',go);go();
+const again=()=>mark(sec(at())||at()==='cv'?at():'home');
+addEventListener('resize',again);document.fonts?.ready.then(again);
+
+/* light and dark */
+const root=document.documentElement;try{if(localStorage.getItem('sk-mode')==='lite')root.classList.add('lite')}catch{}
+$('mode').addEventListener('click',()=>{const f=()=>{const l=root.classList.toggle('lite');try{localStorage.setItem('sk-mode',l?'lite':'dark')}catch{}};document.startViewTransition&&!calm?document.startViewTransition(f):f()});
+
+/* soft light that follows the pointer */
+document.addEventListener('pointermove',e=>{
+ const g=e.target.closest?.('.glow');if(g){const b=g.getBoundingClientRect();g.style.setProperty('--mx',e.clientX-b.left+'px');g.style.setProperty('--my',e.clientY-b.top+'px')}
+ if(!calm&&scrollY<innerHeight){const s=$('hero').style;s.setProperty('--ax',(e.clientX/innerWidth-.5)*90+'px');s.setProperty('--ay',(e.clientY/innerHeight-.5)*90+'px')}
+},{passive:true});
+
+/* numbers count up once, when seen */
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;seen.unobserve(e.target);const el=e.target,full=el.textContent,n=parseFloat(full),dp=full.includes('.')?1:0,tail=full.replace(/[\d.]+/,''),t0=performance.now();
+ const f=t=>{const k=Math.min(1,(t-t0)/1500),v=n*(1-(1-k)**4);el.textContent=k<1?v.toFixed(dp)+tail:full;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}));
+if(!calm)document.querySelectorAll('[data-n]').forEach(e=>seen.observe(e));
+
+document.addEventListener('click',e=>{
+ const to=e.target.closest('[data-to]');if(to)$(to.dataset.to).scrollIntoView();
+ const a=e.target.closest('a[href^="#"]');if(a&&a.hash.slice(1)===at()){e.preventDefault();const t=!sec(at())&&at()!=='home'&&$(at());t?t.scrollIntoView():scrollTo({top:0})}
+ const b=e.target.closest('[data-copy]');
+ if(b){const say=t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy my email',2200)};
+  try{navigator.clipboard.writeText('sanya.khisty@gmail.com').then(()=>say('Email copied'),()=>say('sanya.khisty@gmail.com'))}catch{say('sanya.khisty@gmail.com')}}
+});
+}
+</script>
+</body></html>
